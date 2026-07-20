@@ -1,0 +1,40 @@
+#checkout-popup {
+    max-width: 55vw;
+    margin: auto;
+}
+
+#checkout-popup .checkout-loading {
+    padding: 1rem 0;
+}
+
+#checkout-popup h3{
+    margin: 0;
+    padding-bottom: 1rem;
+}
+
+#checkout-popup .checkout-grid{
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+#checkout-popup .shop_table thead , #checkout-popup .shop_table tbody, #checkout-popup .shop_table .cart-subtotal {
+    display: none;
+}
+
+#checkout-popup .shop_table .order-total td , #checkout-popup .shop_table .order-total th {
+    border: none;
+    padding-top: 0;
+}
+
+.popup--checkout {
+    padding: 1rem !important;
+}
+
+
+@media (max-width: 1024px) {
+    #checkout-popup {
+        max-width: 45rem;
+        padding-inline: 0.75rem;
+    }
+
+}

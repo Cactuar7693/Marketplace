@@ -1,0 +1,15 @@
+/*
+Remove reward point message from checkout
+*/
+
+.woocommerce-checkout .sumo_reward_points_info_message,.woocommerce-checkout .rs_complete_message_checkout {
+    display: none;
+}
+
+body main .woocommerce-checkout .tax-total .woocommerce-Price-currencySymbol, 
+.cart-unit-calculation,
+body #checkout-popup .tax-total .woocommerce-Price-amount .woocommerce-Price-currencySymbol,
+body main table .points-totalvalue td[data-title="Points that can be earned"] .woocommerce-Price-currencySymbol{
+	display: none !important;
+}
+

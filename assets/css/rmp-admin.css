@@ -1,0 +1,6 @@
+/* ── Ragnarock Marketplace — Admin ── */
+.column-rmp_image   { width: 70px; }
+.column-rmp_status  { width: 140px; }
+.column-rmp_price   { width: 90px; }
+.column-rmp_actions { width: 210px; white-space: nowrap; }
+.rmp-approve-btn    { margin-right: 4px !important; }
